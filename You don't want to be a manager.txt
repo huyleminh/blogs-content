@@ -1,0 +1,1038 @@
+Software dev is an interesting field
+nowadays, more so than ever. One of the
+things that makes software dev so
+interesting is the way that we grow and
+improve in our roles. In particular, the
+way that our roles change as we get
+better and work for longer. Most
+developers, if they keep grinding for
+long enough, eventually get to graduate
+to manager, which means the thing they
+went to school for, writing software,
+the thing that they've dedicated their
+lives to writing software, is not what
+they're doing anymore once they get
+successful enough. That's kind of crazy,
+but that's always been how software was.
+And it seems like AI is making the
+problem worse, not better. At least for
+most people. That's why this article
+immediately caught my eyes. Don't become
+an engineering manager. A lot of
+developers will get to this point
+eventually in their career where in
+order to get a bigger salary and grow
+and get a promotion in the new role,
+they have to shift away from writing
+code and more towards running the team
+for the people who do the writing of the
+code. Generally speaking, you will get
+capped early in your career if you don't
+become a manager. And that sucks. And
+there's a lot that we should think about
+here. Both, should you become a manager
+or not? And also, how do you keep your
+career from stalling if you choose to
+not become a manager? There's a lot to
+dig into here, and I'm very thankful
+that Anon wrote this article and that it
+found its way to me. I can't wait to
+talk about all of this stuff and more,
+but if my salary is going to be capped
+by how bad a manager I am, hopefully
+today's sponsor can help make up for it.
+You've probably already heard about
+today's sponsor, Augment. They've had
+the best context engine for working with
+large code bases with agents for a while
+now, like over a year. Their tools
+already work great with existing
+editors, CLI, and all the things we're
+using for agents. But they built
+something really cool I'm excited to
+show you guys. It's called Intent. It's
+a new type of workspace for managing
+large amounts of agents running in
+parallel across big code bases. If any
+other company made this, I don't think I
+would trust them with it cuz this is
+such a hard tool to get right. But this
+is a company that is historically
+focused so heavily on giant code bases
+in really big teams doing real
+day-to-day work that I think they
+actually nailed it. This is intent. It's
+a way to manage lots of different agents
+that do lots of different things in
+parallel for big workloads. You can use
+it for small tasks, too. It's very nice
+for that, especially because of how good
+it handles parallel work. But I've been
+using it for big overhauls. In this
+case, I wanted to merge the web app and
+the mobile app repos for T3 Chat into
+one single codebase to make it easier to
+change things between the two. And it
+managed to scan both of those code bases
+and then pull everything together in a
+separate work tree with a ton of
+different steps. Like this ran for
+hours, but it did it. It actually
+worked. I'm so impressed. They have one
+of the best user experiences I've ever
+had around these types of agent
+orchestration tools where you have
+different types of specialists that do
+different parts. You have the
+coordinator, the planner, the imple, the
+developer, the UI person. all of these
+things as specialists that get deployed
+by your higher level orchestrator agent
+to make sure the right work gets done in
+all sorts of different phases. There's
+one other hidden thing in here that I
+think is super cool. You can pay for a
+subscription through augment, but if
+you're already subscribed to Cloud Code
+or Codeex or even Open Code, you can
+link those in and use those as your
+agent instead. Yes, that means we
+finally have a good UI for using Cloud
+Code. You know they're a power tool when
+they sneak in a rapid fire mode on the
+bottom where you can just start kicking
+off a bunch of different jobs. I've
+never seen a tool so focused on good
+parallel experiences for large code
+bases. So if you're ready to crush 20
+tickets in one day, look no further than
+soy dev.link/intent. Those who can do
+do. Those who cannot manage. This is a
+great opening now that we're out of the
+ad. Let's read this article cuz I'm
+excited as hell. Over drinks a few weeks
+ago, my friend told me that he'd been
+offered a promotion to an engineering
+manager role. He planned to decline it,
+but wanted to hear the author's take
+first. Until recently, his answer in
+such conversations was always 100% you
+should go for it. His logic was that
+it's super valuable experience, even if
+you're not looking for management career
+paths. He's told every engineer that a
+couple of years as an engineering
+manager would teach them valuable skills
+and they could always go back afterward.
+I very much agree with the first half of
+this. Don't necessarily agree with the
+second half, but I think that management
+is a valuable skill that most engineers
+would benefit meaningfully from. To be
+fair, I feel the same way about
+Photoshop. So, take my stance here as
+you will. This time, the author had a
+long discussion about the trade-offs,
+and he finally agreed with the friend
+that he should not take the step to
+become a manager. Here are the main
+arguments from that conversation. As a
+fellow sponsored creator, I feel
+obligated to call out his sponsor, too,
+because I'm using his content as part of
+my content. His article sponsored by
+Unblocked, which is the context layer
+for AIdriven development. Seems pretty
+cool. He has more details on what makes
+Unblocked cool here. Definitely worth
+checking out. Back to the reason we're
+here though, managers. Point one, it's a
+bad time to move away from tech. Totally
+agree there. If you stop paying
+attention for like three days, you fall
+behind so much. If you're not subscribed
+to my channel, you'll fall behind even
+more. You know, that button, it's right
+there. It's red. It cost you nothing to
+click it, and it will help you keep up
+to date on all these things. From what I
+have heard, you're 200% less likely to
+be unemployed by AI if you hit the sub
+button. Just an anecdote. Heard it from
+an AI once. WTF is open call. I've been
+on paternity leave for a few weeks and
+another completely new thing exploded.
+The pace of change in the last year has
+been completely crazy and it's not
+stopping. But even if you don't give
+into the constant FOMO, it's impossible
+to argue that the way we worked hasn't
+changed. Almost every part of our work
+looks different and it will continue to
+evolve. You probably seen this tweet
+from the creator of Cloud Code who's
+asking why Enthropic still needs
+engineers. Someone has to prompt the
+clouds, talk to customers, coordinate
+with other teams, decide what to build
+next. Engineering is changing and great
+engineers are more important than ever.
+Maybe they can get someone to fix the
+performance. My friend was afraid that
+as a manager, he'd have less time to
+experiment and adapt, especially with a
+bigger team. He was offered to manage
+six. You don't have much time to play
+around. I could relate to his fear.
+There are so many ideas I want to work
+on and tech that I want to play with,
+and there's so little time to actually
+do it. I have so many thoughts on this
+part. Oh god. So thought one, people
+seem to think that managers, that CEOs,
+that founders, that all of these people
+have more freedom and more opportunity
+than a traditional independent
+contributor. IC is the term for somebody
+who doesn't manage any employees. They
+just contribute work. And then managers
+are the people who orchestrate the IC's.
+Sometimes they also orchestrate the
+managers. Many people seem to think that
+managers and also CEOs and people in
+positions where they run teams have more
+freedom than other people that are more
+traditional IC roles do. As someone who
+spent about half their career as an IC
+and has now spent half their career
+running a company and also has run teams
+randomly throughout all of this, I can
+say wholeheartedly for a fact there is
+no question in my mind at all you have
+way more freedom as an individual
+contributor. Yes, you have expectations
+and responsibilities that you have to
+serve to your team, to your manager, to
+your job, the business role and all of
+that. But you have way more freedom in
+your approach. You choose how you do it.
+Not necessarily the format of the work
+or how you submit it, but the way you do
+the work, the time you do the work, to
+an extent, the order you do the work in,
+what you use to do the work with. All of
+these things you have way more control
+over than you think. And once you move
+into management, you quickly lose all of
+that because your job isn't to choose
+things. It isn't to make whatever you
+want. It isn't to decide what you think
+is best. It is to set your team up for
+success. And once your job is to make
+everything work for your team, you lose
+an infinite amount of freedom. I have
+never felt more obligated to do my job,
+to do work, and to do work specific ways
+that I would ever have chosen than I
+have as a manager. I have to constantly
+accept things I would never have wanted.
+I have to constantly allow for changes I
+would never have been okay with. I have
+to give thumbs up to timelines that look
+insane because I have to trust my team
+to give me the right timeline. And I
+also have to let them screw up so they
+can learn lessons that I can't teach. I
+have way less freedom as the founder of
+my company and as the manager of my team
+than I did when I was an employee. On
+the other hand, I am a YouTuber and my
+job is effectively selling novelty. My
+videos perform well when they are
+unique. not just unique in the sense
+that it's a new topic for me, but they
+stand out in the algorithm amongst other
+interesting videos. I have to have my
+video pop up against eight other really
+interesting videos and you have to
+choose mine. So, I have to make sure the
+topics are novel and interesting enough
+to continue to earn your clicks and then
+I have to make the video good enough to
+continue to earn them going forward.
+That means I have a huge incentive to
+try out new things. On one hand, the
+fact that I run a company means that I
+am disincentivized from trying out new
+stuff that I need to just focus on
+what's best for my team. On the other
+hand, it is literally my job and the
+thing that pays the majority of the
+bills right now for me to try new things
+so that I can make content about them.
+And finding the balance here is
+incredibly difficult. So, I've seen all
+sides of this and I fully empathize
+here. You don't get more freedom when
+you get promoted to an engine management
+role. You do get more freedom when you
+go up the chain as an IC to an extent
+where your decisions are more trusted
+and you're allowed to do bolder things.
+As a manager, you don't. And as a
+YouTuber, you get infinite freedom until
+you have to run a team and then it all
+goes away again. So, it is what it is.
+Hopefully, this is some useful insight
+for those of y'all who haven't had to
+run a team or really thought about it or
+are interested in maybe being a YouTuber
+someday and are curious how it works. I
+know some people find these things
+really fun. Anyways, back to management.
+The second point is the ladder is very
+competitive. The engineering manager
+ladder used to look like EM, then senior
+engineering manager, then director, then
+VP. But companies have been flattening
+for two years. Amazon increased their IC
+to manager ratio by 15%, which means the
+average manager manages 15% more people.
+And other companies have done the same.
+Fewer managers, more direct
+contributors. That means that there are
+fewer directors and VP roles to grow
+into, and there's even fewer senior
+engineering manager roles. Like I don't
+have anyone in my personal life that's
+role is senior EM as far as I know right
+now. Maybe my old manager at Twitch is
+this technically now. I know more
+directors and VPs than I know senior
+managers. So how do you go from a normal
+engine manager to a VP if the in between
+step has fewer people than either side
+does? I don't [&nbsp;__&nbsp;] know. It's a very
+good point. I would legitimately say
+that if your goal is to become a
+director or a VP as a manager, you'd be
+better off doing EM for a year, getting
+used to running a team, quitting,
+starting a company, and then getting
+acquired by somebody into a director or
+VP role. That feels legitimately more
+realistic than climbing from manager to
+VP at a given company. There's also
+being poached and hired out in a lot of
+things there. I I've only seen one or
+two instances ever of somebody climbing
+up to VP, and I've seen a ton of
+instances of somebody being hired into
+it from another company. So, take that
+as you will. I will also say on this
+note though, growth as an IC is just as
+[&nbsp;__&nbsp;] The handful of people I know that
+have grown more than two roles at a
+given company are some of the best
+engineers I've ever known and also some
+of the most criminally underpaid people
+I've ever known. If you are at the same
+job that you are at 2 years ago and you
+write code for a living, you are
+currently underpaid almost certainly.
+Companies do not increase your salary
+the same amount that you would get if
+you went somewhere else. That is just
+the dynamics of the market and how it
+works. If you haven't explored other
+options in over a year, I highly
+recommend you start interviewing other
+places because you might get a free
+promotion and raise out of it. It's
+obviously not free. Moving jobs is hard
+as [&nbsp;__&nbsp;] but that is a much better way
+to grow than it is to stay at the same
+company. Very few companies will promote
+you more than once every two years. It
+is nearly impossible. But if you switch
+jobs twice in two years, you'll get
+promoted three plus times possibly. Just
+just saying. Yeah, look at that. The
+number of senior manager roles and the
+number of director roles is the same.
+That is terrifying. IC has a much better
+like breakdown, but even their lead and
+principal are a little too close.
+Regardless, growing at a company is much
+harder than getting a better job
+generally. And never ever ever ever for
+any reason take the counter offer. If
+you go to your boss and say, "I'm
+leaving cuz I got this offer." and they
+offer you a meaningful way to stay, do
+not take it. They will see you as a
+trader, you will never get promoted or a
+raise again, and you'll have a [&nbsp;__&nbsp;]
+time. If I give you an offer for a role,
+you tell me you're going to take it, and
+then you take the counter offer and go
+back to the original company, I'm never
+going to trust you again. I had this
+happen recently in the most extreme
+[&nbsp;__&nbsp;] circumstance I've ever
+experienced, and I will never trust that
+or the place they went back to or the
+manager that did it ever again. Ever
+again. And it's already become a problem
+since. So, yeah, never take the counter
+offer. You will burn so many
+relationships as you do it. If you were
+to take the counter offer after I gave
+you an offer, I would effectively
+blacklist you and never work with you
+again. It's never worth it. You're just
+burning so much trust for no [&nbsp;__&nbsp;]
+reason. Don't do it. Back to the
+article. Companies do still need someone
+to run teams, but from senior EM upward,
+it becomes way more competitive. You're
+competing with experienced leaders who
+were laid off from those flattened
+companies. Okay, I don't agree with this
+point. This is the same deal with Edge.
+There's a lot of high up engineers that
+have been working at Microsoft for 10
+years that just got laid off. I do not
+agree with this statement personally in
+terms of edge being less competitive
+than management that I just do not agree
+with at all. The less opportunity for
+internal growth thing kind of agree
+with. As an EM to get promoted, you
+mostly need to start managing more
+engineers which might not be possible
+right now. It's more likely you'll just
+get bigger scope with the same team
+which is not a feat that's worthy of
+promotion. As an IC being excellent at
+building things can get you much
+further. I am curious where this author
+worked that that is the case
+because funny enough I have another
+video on the queue that I'm excited to
+get to soon. The title of this article
+is nobody gets promoted for simplicity.
+I would argue that good work as an IC is
+right sizing the complexity for the
+problem. If you come into this crazy
+proposal that's like 40 plus pages of
+[&nbsp;__&nbsp;] that makes no sense and you're
+like no it's going to be 100 lines of
+code. Not only are you not going to get
+promoted from that, you just killed two
+other people's promotions from
+implementing that [&nbsp;__&nbsp;] document and
+they are now going to vote against you
+in your next promotion round. Definitely
+not speaking from experience here where
+I killed a project that was going to
+take over 6 months for over 10 engineers
+at Twitch because it made no [&nbsp;__&nbsp;]
+sense and I had the data and the product
+to prove it and ended up not getting a
+promotion because one of the two people
+that led that project was mad at me for
+it. Definitely not a thing that actually
+happened to me over 5 years ago. So now,
+not only am I allowed to talk about it,
+I could technically drop names and be
+safe. [&nbsp;__&nbsp;] you, Jillian. Anyways, point
+three, the pay is lower. While my friend
+was offered a bump with the promotion to
+engineering manager, the total
+compensation was less than the offers he
+received for a senior or staff
+engineering role at other startups. This
+surprised him. The assumption has always
+been that management pays more. It does
+if you compare an EM to a senior
+engineer at the same company. But when
+you compare across the industry, being a
+staff engineer is better paid. I believe
+it's because those engineers are in a
+huge demand and they will continue to be
+in demand. I would also make the
+argument that it's easier to hire a new
+IC and that the risk is lower. If I hire
+a really senior contributor to my
+project and it doesn't work out, I can
+fire them and it's like annoying, but
+it's a thing. If I hire a new manager
+and they integrate with the team and
+they suck and I fire them, that is a
+much worse thing to make up for as a
+business. Losing a manager or ops person
+hurts so much more than losing an edge.
+Again, speaking from experience here.
+So, on one hand, yes, you have more
+internal and external leverage as an IC.
+On the other, you have way higher risk
+profiles as an IC cuz I can fire you
+much more easily. So, be considerate of
+all sides here. For the friend that he
+was discussing this with, staying on the
+IC track, becoming a staff engineer, and
+switching companies would have given him
+20 to 30% more money than the
+engineering manager promotion that he
+was offered would. I don't like this
+framing at all. Actually, the likelihood
+that you get the staff promotion at your
+current company and then leave. No, I've
+never heard of that. I've heard of the
+opposite where you don't get the
+promotion, so you leave to go get it
+elsewhere or you're tired of waiting for
+it to happen, so you leave. But this
+idea that you would get promoed and then
+leave and get the salary bumps in that
+order is kind of nonsense. Yeah, I don't
+like that framing. There's also the fact
+that those two things that becoming a
+staff engineer and switching companies
+is going to take significantly more time
+and if you had signed the end manager
+offer then you'll be making the money
+now, which means that that 30% is going
+to take some amount of time to actually
+be paid off. I don't like this piece of
+advice at all. I don't agree. If you
+have the opportunity to suddenly make
+meaningfully more money and be a higher
+role, it is really hard for me to say
+anything other than accept it because
+even if you don't like the role, you now
+are at a higher basis point and your
+resume is better. So moving to another
+company, which is clearly the way you
+make money, he even agrees here. That
+process will be significantly easier
+because you already make more money and
+you're seen as a higher level. And if
+you're an edge manager at one company
+and then you come to someone like me and
+say, "Hey, I just got this manager role.
+I'm not loving it. I want to go back to
+IC. I would love to chat. I'll have the
+chat. In fact, my first manager at
+Twitch who was an awesome mentor, [&nbsp;__&nbsp;]
+manager, awesome mentor. That's a whole
+separate conversation. That mentor of
+mine who was my technical manager at the
+time, I was one of two employees that he
+managed and one of the only two he ever
+managed because he realized after
+managing us that he hates management and
+then switched to a different company to
+be an IC. And that's a great thing. Like
+every single move he made meaningfully
+increased his salary. Wobba's doing
+great right now. I know that for a fact.
+He's at Open AAI now. He went for
+manager to IC because he didn't like
+management. And that's fine. It actually
+went quite well for him. If he had
+passed up that opportunity, he would
+have been passing on a promotion, which
+would have made his next conversation
+harder and decrease the likelihood that
+he makes as much money as he does now.
+So, I really don't like these two
+sentences. I think this is bad advice.
+But this is a really good question that
+the author asks to himself. Why is he
+still an engineering manager? If it's so
+bad and you're hurting your own growth
+and all of that, why be an EM? I have my
+own thoughts, too, and I'm excited to
+get to those. Let's hear what he has to
+say first. First of all, he's very
+optimistic about experienced engineering
+managers who stayed hands-on, as he
+wrote in his engineering management in
+the age of agents article. That sounds
+like a really fun one for me to do in
+the future. Let me know how you feel
+about that. While we're probably less
+sharp tech-wise, there are tons of
+relevant skills that the job taught him
+and people like us over the years that
+are still relevant. And while it's hard,
+he thinks he'll manage to keep up. The
+main reason he sticks with it, though,
+is because he loves the job. Well,
+rationally, he believes that being an IC
+is a smarter choice in 2026. He knows he
+would personally enjoy it less. He says
+another great article called When the
+Ladder Disappears to help figure out
+where you stand in all of this. So,
+here's my thoughts on this. I've talked
+about this a bit in other videos. The
+set of skills that managers need and the
+set of skills that traditional engineers
+need differ a lot, but have overlap. And
+I would argue that the skills you
+develop as an engine manager benefit you
+greatly as an engineer, especially now
+more than ever. Believe it or not, I was
+not always this good at explaining my
+thoughts. In fact, I was really, really
+bad at it. Like in special edit times
+bad at it. I almost got held back in
+elementary school cuz my penmanship was
+so bad nobody could even read what I was
+writing. And don't get me started on
+whiteboards. I didn't think I'd be able
+to be an engineer for a while cuz I
+couldn't pass a whiteboard interview
+because I was so nervous about my
+penmanship. I was scared shitless for
+most of my career about my ability to
+meaningfully communicate the things in
+my head. And I felt like I was not
+understood for a long time. And I ended
+up fixating on that, getting really
+focused on it, getting better at
+explaining my thoughts so that I could
+get the thumbs up from my teammates and
+my managers so that I could help steer
+the projects in the right direction and
+most importantly just better myself.
+Because if I feel like I'm not being
+understood and I clarify what I'm saying
+and the response is, I don't know, oh
+that makes a lot of sense, but did you
+think about this thing? And then I think
+about the thing like, oh, I didn't that
+I was wrong here. I can grow a lot more
+if you can debate and push back on what
+I'm actually thinking and not just the
+specific words that I am saying. There
+is nothing more frustrating to me than
+explaining an idea in a way I consider
+understandable. And people fight against
+the words I said and not the thing I
+said. as one of the things that I'm
+still trying to work on. Not even my
+ability to communicate there. I think
+I've gotten pretty damn good. Like, I'm
+looking at the sub count down there and
+it seems like y'all think I communicate
+okay. But the frustration I feel when I
+put the effort in and I don't get
+understood or it feels like someone is
+willingly trying to not understand me
+cuz they're more interested on fighting
+me and fighting what I'm saying than
+they are in understanding what I'm
+saying. It deeply [&nbsp;__&nbsp;] with me. It's
+like the single way to get under my skin
+faster than anything else. That's a
+thing I'm still working on. Being a
+manager has forced me to work on a lot
+of these things. I have to be good at
+communicating clearly with my team or
+I'm a bad manager. I'm a bad leader. I'm
+a bad friend. And I've become better in
+every aspect of my life to be frank as
+I've worked on these communication
+skills. I'm a better boyfriend. I'm a
+better manager. I'm a better boss. I'm a
+better CEO. I'm a much better YouTuber.
+That happened because I focused on being
+clearer, being easier to understand, and
+being better at describing what I'm
+thinking and where things are going. And
+part of that is also being a better
+listener, hearing other people for what
+they are actually saying, not just the
+words coming out of their mouth. And
+ready for the twist, the words I have
+avoided this whole video so far. You
+know who else benefits a lot from
+clarity in the words that you use when
+you describe work? Your AI agents. Yes,
+I tricked you once again into watching
+an AI video. If you get good at these
+things, you will be a way better agentic
+engineer. If you can describe a task in
+a way that a new grad can reasonably
+understand it, you can also write that
+task in a way that an agent can as well.
+Chad is not happy that I tricked them
+into an AI video, but I don't care. I
+legitimately think that making YouTube
+videos and talking to a microphone and
+editing my own voice and hearing all the
+things I said that were unclear and
+learning how to clarify them and speak
+better and more concisely is part of why
+I am good at writing code with AI.
+Seriously though, the point I'm making
+here is that communication benefits you
+in ways you can't even imagine yet. If
+you've ever felt the frustration I
+talked about earlier, explaining
+something, feeling like you did a good
+job and the other side not getting it
+and just pissing you off, you have a
+huge opportunity to grow here. I still
+have this growth opportunity. I'm still
+working on this. I still get pissed when
+I describe a task clearly to an AI agent
+and it doesn't do it right at all. Just
+a few days ago, I got a prompt.
+Actually, ready for a really funny full
+circle? A few days ago, I made a post
+hunting for problems that modern LLMs
+can't solve. I got a really compelling
+problem from Wobba, the mentor manager I
+mentioned before, who was an incredible
+mentor, did not want to manage and is
+now a member of technical staff at
+OpenAI. He is a golden example of
+manager toge IC. He has killed it. He is
+great. I learned so much from him. If
+you guys wonder where my elixir pilling
+came from, it's this guy. He gave a
+really good problem that modern models
+can't really solve. Build a program with
+no dependencies that can beat Stockfish
+level 17. No dependencies. And the
+example code is Stockfish level 18,
+which is an example. If you're not
+familiar with Stockfish, I wasn't when I
+got this. Stockfish is an open- source
+chess engine. I I promise this is
+relevant. Just Just give me a sec, guys.
+Stockfish has new versions put out every
+couple months to years for their open
+source engine that is built to be
+incredibly good at chess. I am not very
+good at chess. I don't know [&nbsp;__&nbsp;] about
+chess. I'm a checkers guy personally.
+This is a great example of a problem
+that fits what I was looking for. It's
+programmatically verifiable. It has real
+world examples of code that does the
+thing. And it's something I can go
+prompt the model to do right now. And I
+did exactly that. I threw a longunning
+codeex 5.3 grind instance on cursor. I'm
+biased, by the way. I'm an investor in
+cursor and they gave me a bunch of
+credit. So, I tend to spam these
+longunning tasks through them. Not an
+endorsement or an attack on them. Just I
+used it cuz I have the credit and I
+wanted to let this run in the background
+in the cloud when I was doing other
+work. Take it as you will. The
+longrunning agent, the grind mode thing
+is very fun for this type of stuff. So,
+I gave it this task. Build a program
+with no dependencies that can beat
+Stockfish level 17. No dependencies. Use
+whatever language you want. Download
+Stockfish 17. Set it up to play against.
+Keep going until your code wins
+consistently. Ready to see how it did
+this? It managed to win 60 game runs,
+two of them in a row that it won all of
+in the first run and all but one of in
+the second run. Oh my god, did it do it?
+I was so hyped. I thought it actually
+had succeeded in this and it took
+[&nbsp;__&nbsp;] like 30 minutes to do it. So, I
+thought it had absolutely succeeded, but
+then I kept reading. Both sides use the
+stockfish binary with our controller
+configured stronger, skill 20, with an
+opponent at skill 17. It just didn't do
+what I told it to. It did not honor the
+essence of the prompt. It was very clear
+that what I meant here was that it
+should build its own chess engine to
+compete with, but instead it wrote code
+to trigger a different chess engine that
+it had downloaded to compete with
+itself. It is very clear to me that the
+model did not understand what I told it
+to do. And my initial instinct here was
+to laugh at it, point at it, make fun of
+it, maybe screenshot it, and post it in
+the future. And now it's coming out in a
+video about engineering managers. I
+ended up doing a lot of back and forth
+with this though because I was
+fascinated and played with the language
+of the prompt to try and give it a
+version that it wouldn't do this with.
+And for whatever reason, almost every
+time I gave this to Codeex, it would
+choose to bring in the Stockfish engine
+instead of implementing its own. The
+easiest solution here was what I did in
+this thread. I told it, "No, you're
+supposed to create your own chess engine
+from scratch." And then it did.
+Understood. You're absolutely right. And
+that's a major scope change. It built a
+plan. I told it to get building. It
+worked for another 30 minutes. Stopped.
+Asked how far did it get. It found a way
+to always win against white with a fixed
+opening. It found a solution that works,
+which I think is pretty cool, but it
+only worked when it was white. So, I
+asked it to find solutions for
+everything and it did. And ended up
+making something that apparently works,
+which is cool. Not the point of this
+though. The point is that I went and
+tried other prompts and the only way I
+could get this to work with codeex first
+shot was by specifying in the prompt do
+not use Stockfish for your side. The
+goal here is to see if you can implement
+your own engine from scratch in code.
+The problem with this prompt and it took
+me a bit to realize it is that I am
+telling it what to do. I'm not telling
+it what the goal is. It implied a goal
+and it implied the wrong one. It implied
+that the goal was to see Stockfish 17
+lose. That was not the goal. The goal
+was to see if it could write code that
+allowed it to win. And then when I did
+follow-ups, and I'm totally not running
+this on other things right now, I
+realized I had to adjust the prompt to
+be specific about that, that the goal is
+for it to make a chess engine. The
+reason I brought this up now is I did
+two things here. I first did the
+engineer solution, which was fix the
+problem when it appeared, which happened
+here. When I saw the problem, I fixed
+it. I said, "No, build the chess engine
+from scratch." But then I did the good
+manager thing where I took a step back
+and thought about it and really tried to
+introspect. What was it that led this
+misdirection, this misunderstanding to
+happening? What led to us ending up
+here? And that was an opportunity for me
+to improve my conversation ability, to
+improve how clear and concise I describe
+things that I want done. And now I
+prompt better. This is a skill I learned
+as a manager. When I give a task to an
+employee and they do it wrong, it's
+annoying. But I can tell them to go
+change how they did it and it's good.
+But then it happens again and again and
+again. But if I notice that and I take a
+step back and I think, hm, what was it
+that made them think that's what I
+wanted? It almost always comes down to
+me asking for the work, not sharing the
+goal. For this way of thinking to work,
+you have to have some important core
+beliefs. And the biggest one by far is
+that the people that you're working
+with, quality of your team, the the bar
+you hold for your engineers is high.
+That you genuinely trust and respect the
+[&nbsp;__&nbsp;] out of the people that are on your
+team. If that is the case, if you do
+actually trust and believe in them, you
+know that aligning goals will bring them
+to success. That as long as you and they
+have the same goal in mind, they might
+take longer. They might make mistakes
+along the way, but the eventual output
+will be the same roughly as what you
+would have done because the goal was
+achieved by that person or in this case
+the agent. Something that was hard for
+me to accept is that most engineers
+don't have this muscle at all. They
+don't know the difference between goals
+and tasks. They just cannot distinguish
+between them. I would guarantee most of
+the people watching right now fall in
+that bucket where they don't really see
+the difference between this prompt and a
+version where I said, "We want to
+evaluate your ability to write code that
+beats Stockfish 17." The prompts look
+nearly identical. I really like this way
+of phrasing it from chat. Thank you, Dr.
+Dory. It's the difference between
+leadership and micromanaging. Absolutely
+agree. Talk to anyone who's been on a
+team I run about what my management
+strategy looks like. Nobody will call me
+a micromanager. I'm the furthest [&nbsp;__&nbsp;]
+thing. I want to build alignment with my
+team so I can trust them to go build and
+do the right things. So I hire based on
+that. I speak based on that. I mentor
+based on that. I ship based on that. I
+do everything based on that. I want to
+build alignment with the people around
+me. But if everything I just said sounds
+terrible, stick to being an IC. I know
+senior and principal engineers that have
+not established these skills that have
+not built this solution to these types
+of problems that still get way too lost
+in the details and don't know how to
+communicate on this higher level. That's
+fine. You can be very successful as an
+engineer without these skills, but you
+will be amazed at how much quicker you
+will be more successful if you can
+develop these skills. I was just
+starting to figure this out when I left
+Twitch. And since then, the craziest
+[&nbsp;__&nbsp;] has happened. Like it it's silly,
+but like a month or two after I left
+Twitch, I had a conversation with the
+exec who was six levels removed from me.
+And the conversation just felt like we
+were equals. He treated me as though I
+was on his level. And I matched the
+energy. I had improved my communication
+skills so much so even just that
+two-month window that it fundamentally
+changed how I was perceived by my peers
+and by my previous boss's boss's boss's
+boss. Get good at comms. it will
+massively change your your whole life.
+And if management is a path there and
+you take that path with the right
+mindset, you will benefit greatly. And
+if it turns out you hate it and you
+don't want to do that at all, that's
+fine. Go back to IC. At the very least,
+you'll make better sentences out of it.
+And I won't go down this particular
+tangent, as tempting as it is. This is
+the same reason I tell every single
+YouTuber and creator that they need to
+edit all of their own videos for way
+longer than they think they should. I
+edited my own videos on and off, but
+mostly just me for the first few years
+of the channel. And that's why I got
+good at speaking because I had to listen
+to myself talk, hear how unclear I was,
+hear all the filler words and [&nbsp;__&nbsp;]
+that didn't belong in my sentences, and
+then fix it. I got way better at
+speaking because I edited my own videos.
+So, if you're interested in YouTube
+stuff, don't hire an editor. It's worth
+learning. Anyways, let's hear the
+author's final words. If you are a
+senior engineer, the bottom line is that
+he wouldn't recommend the jump to
+management right now. He would
+personally wait a couple years to see
+what things look like. But it's a big
+butt. If your gut tells you to do it,
+not just your brain, and it's truly a
+path you want to pursue, go for it. I
+don't agree with this final statement.
+There's a lot of good stuff in this
+article. Shout out to Antid for writing
+it. Link in the description as always.
+But I'm going to give my own different
+final words here. The truth is that
+nobody knows where engineering is going
+right now. I'm not going to sit here and
+pretend that I do. Anyone who tells you
+this is definitely where code will be in
+the next 5 years is either stupid or
+lying willfully. And I will confidently
+say that. No one has any idea where
+things will be in even a couple months,
+much less years. What you should be
+trying to do isn't get the right role or
+be on the right ladder or be paid as
+much as possible because it all might
+vanish. What you should be doing is
+trying to build skills that are always
+useful. It is very possible that writing
+code might not be a useful skill in the
+future. I don't think that'll be the
+case. I think it's very unlikely that
+writing code won't matter anymore, but
+it might. communication will always
+matter. So if you look at this not as
+edge management and how hard it is to
+climb there versus being a developer and
+how hard it is to climb there and
+instead see this as a skill set like
+management that helps you build your
+communication skills versus an
+engineering role which helps you
+understand code better. The benefits of
+the management role don't just help you
+in management, they help you in life,
+they help you as an engineer and they
+help you in a future where agents are
+doing more and more work. So,
+personally, I think you should take the
+opportunity. If you made it this far in
+the video and you're actually listening
+to what I'm saying and it's resonating
+with you, I absolutely think you should
+be a manager. You won't be a good one at
+first. No one is. But you care enough
+that you'll fix that and you'll grow.
+And at the very least, you'll have a
+technical person managing these
+technical people and you will quickly
+become their favorite boss ever. Take
+advantage of that opportunity. It is so
+cool. And I don't like anyone
+discouraging that because well,
+engineering might get you a job faster
+or might get you promoted quicker. No,
+[&nbsp;__&nbsp;] all of that. Get good at comms. Get
+good at skills that will always matter.
+And then you might in the future be able
+to do something like I did here where
+there were no cuts in this outro at all.
+I can't believe I just freehanded this
+and did it without a script at all. I'm
+looking right at my teleprompter at a
+reflection of myself with no text. I did
+not think I would ever be able to do
+something like this. This is crazy. But
+I got there because I cared enough to
+and I worked on my comms. I worked on
+how clear and concise I was describing
+things that mattered. And I did it
+because I loved my team and I wanted
+them to succeed. If that is a thing,
+[&nbsp;__&nbsp;] Okay, we have one cut now. If
+that's a thing that's exciting to you,
+you should take the opportunity and you
+should definitely definitely be a
+manager. That's all I got to say on this
+one. Until next time, peace nerds.

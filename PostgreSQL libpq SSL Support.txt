@@ -1,0 +1,84 @@
+# PostgreSQL libpq SSL Support Documentation
+Source: https://www.postgresql.org/docs/current/libpq-ssl.html
+
+## Overview
+
+PostgreSQL has native SSL support for encrypting client/server communications using TLS protocols. libpq reads the system-wide OpenSSL configuration file (openssl.cnf). Override with OPENSSL_CONF environment variable.
+
+## 32.19.1. Client Verification of Server Certificates
+
+By default, PostgreSQL will NOT perform any verification of the server certificate — meaning server spoofing is possible without client knowledge.
+
+### Chain of Trust
+- Place a root (self-signed) CA certificate on the client
+- Place a leaf certificate signed by that root CA on the server
+- Intermediate certificates can link leaf to root
+
+### Two Verification Modes
+- `verify-ca`: verifies server is trustworthy by checking certificate chain up to root
+- `verify-full`: also verifies server hostname matches certificate name (recommended for security-sensitive environments)
+
+### Host Name Matching (verify-full)
+- Matched against Subject Alternative Name (SAN) attributes
+- Falls back to Common Name if no dNSName SAN present
+- Wildcard (*) matches all characters except dot (.)
+- IP addresses matched against iPAddress or dNSName SANs
+
+### Root Certificate Location
+- Unix: ~/.postgresql/root.crt
+- Windows: %APPDATA%\postgresql\root.crt
+- CRL file: ~/.postgresql/root.crl
+
+### Configuration Parameters
+
+| Parameter    | Environment Variable | Purpose                        |
+|-------------|---------------------|--------------------------------|
+| sslrootcert | PGSSLROOTCERT       | Root certificate file location |
+| sslcrl      | PGSSLCRL            | CRL file location              |
+| sslcrldir   | PGSSLCRLDIR         | Directory containing CRL files |
+
+## 32.19.2. Client Certificates
+
+When server requests client authentication:
+- Client certificate: ~/.postgresql/postgresql.crt
+- Private key: ~/.postgresql/postgresql.key
+
+### Override Locations
+
+| Parameter | Environment Variable |
+|-----------|---------------------|
+| sslcert   | PGSSLCERT           |
+| sslkey    | PGSSLKEY            |
+
+### Key Permissions (Unix)
+chmod 0600 ~/.postgresql/postgresql.key
+
+### Format
+- PEM or ASN.1 DER format
+- Key can be cleartext or encrypted (passphrase via sslpassword parameter)
+
+## 32.19.3. SSL Mode Descriptions
+
+| sslmode     | Eavesdropping | MITM Protection | Description                                    |
+|-------------|---------------|-----------------|------------------------------------------------|
+| disable     | No            | No              | No security, no encryption overhead            |
+| allow       | Maybe         | No              | Encrypt only if server insists                 |
+| prefer      | Maybe         | No              | Encrypt if server supports (DEFAULT)           |
+| require     | Yes           | No              | Encrypted, trust network for server identity   |
+| verify-ca   | Yes           | Depends on CA   | Encrypted, verify server certificate chain     |
+| verify-full | Yes           | Yes             | Encrypted, verify certificate + hostname match |
+
+Default is `prefer` — not recommended for secure deployments.
+
+## 32.19.4. Client SSL File Summary
+
+| File                          | Contents                     | Effect                                  |
+|-------------------------------|-----------------------------|-----------------------------------------|
+| ~/.postgresql/postgresql.crt  | Client certificate           | Sent to server                          |
+| ~/.postgresql/postgresql.key  | Client private key           | Proves client certificate ownership     |
+| ~/.postgresql/root.crt        | Trusted CA certificates      | Verifies server certificate             |
+| ~/.postgresql/root.crl        | Revoked certificates list    | Server cert must not be on this list    |
+
+## 32.19.5. SSL Library Initialization
+
+PQinitOpenSSL and PQinitSSL are deprecated and no longer required since PostgreSQL 18. OpenSSL 1.1.0+ handles duplicate initialization gracefully.
